@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2bgc_assignments</title>
+    <style>
+      :root {
+        font-family:
+          Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI",
+          sans-serif;
+        color: #17191c;
+        background: #aeb1b5;
+        font-synthesis: none;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        min-width: 320px;
+        min-height: 100vh;
+        margin: 0;
+        background:
+          radial-gradient(circle at 15% 10%, rgba(255, 255, 255, 0.42), transparent 28rem),
+          linear-gradient(135deg, #b7babd 0%, #989ca1 100%);
+      }
+
+      #app {
+        width: min(720px, calc(100% - 40px));
+        min-height: 100vh;
+        margin: 0 auto;
+        display: grid;
+        align-content: center;
+        padding: 48px 0;
+      }
+
+      .shell {
+        border: 1px solid rgba(255, 255, 255, 0.5);
+        border-radius: 24px;
+        background: rgba(238, 239, 240, 0.88);
+        box-shadow:
+          0 24px 60px rgba(43, 46, 49, 0.18),
+          inset 0 1px 0 rgba(255, 255, 255, 0.8);
+        padding: 40px;
+        backdrop-filter: blur(12px);
+      }
+
+      .eyebrow {
+        margin: 0 0 8px;
+        color: #72777d;
+        font-size: 0.75rem;
+        font-weight: 800;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        margin: 0 0 28px;
+        font-size: clamp(2rem, 7vw, 3.25rem);
+        line-height: 1;
+        letter-spacing: -0.045em;
+      }
+
+      ul {
+        display: grid;
+        gap: 12px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      a {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        min-height: 64px;
+        padding: 16px 20px;
+        border: 1px solid #cfd1d3;
+        border-radius: 14px;
+        color: #24272a;
+        background: rgba(255, 255, 255, 0.72);
+        font-weight: 700;
+        text-decoration: none;
+        transition:
+          transform 160ms ease,
+          border-color 160ms ease,
+          background 160ms ease,
+          box-shadow 160ms ease;
+      }
+
+      a::after {
+        content: "→";
+        width: 34px;
+        height: 34px;
+        display: grid;
+        place-items: center;
+        border-radius: 50%;
+        color: #f2f3f4;
+        background: #3e4246;
+        transition: transform 160ms ease;
+      }
+
+      a:hover,
+      a:focus-visible {
+        transform: translateY(-2px);
+        border-color: #aeb1b5;
+        background: #fff;
+        box-shadow: 0 10px 24px rgba(62, 66, 70, 0.12);
+        outline: none;
+      }
+
+      a:hover::after,
+      a:focus-visible::after {
+        transform: translateX(2px);
+      }
+
+      @media (max-width: 520px) {
+        #app {
+          width: min(100% - 24px, 720px);
+          padding: 24px 0;
+        }
+
+        .shell {
+          border-radius: 18px;
+          padding: 24px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app">
+      <main class="shell">
+        <p class="eyebrow">Coursework</p>
+        <h1>2bgc Assignments</h1>
+        <nav aria-label="Assignments">
+          <ul>
+            <li><a href="src/assignment_1/index.html">Assignment 1</a></li>
+            <li><a href="src/assignment_2/index.html">Assignment 2</a></li>
+            <li><a href="src/assignment_3/index.html">Assignment 3</a></li>
+          </ul>
+        </nav>
+      </main>
+    </div>
+  </body>
+</html>
